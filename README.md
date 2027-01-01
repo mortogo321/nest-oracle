@@ -94,7 +94,7 @@ to relative paths so plain `node` runs them):
 
 ## CI
 
-`quality` (biome + typecheck + vitest) → `build` (`build:all`) → `docker` (production build, no push). Dependabot weekly (npm/docker/actions).
+`quality` (biome + typecheck + vitest) → `build` (`build:all`) → `docker` (production build, no push).
 
 ## Roadmap
 
